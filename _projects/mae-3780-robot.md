@@ -1,17 +1,16 @@
 ---
-layout: "MAE 3780"
-title: "Robot Competition Project"
-description: MAE 3780 Robot Competiton Project
-technologies: [Arduino, TinkerCAD, QTI, Light Sensor, Servo Motor, Position Servo]
-image: /assets/images/RobotPhoto.pdf
-permalink: /projects/mae-3780-robot/
+layout: project
+title: "MAE 4272 Final Design Report"
+description: "Fall 2026 — Final Design Project"
+technologies: []
+permalink: /projects/mae-4272/
 author_profile: true
 ---
 
+## Project overview
 
+This page will document my MAE 4272 final design project for Fall 2026.
 
-[Click here for my final report]({{ "/assets/3780 Final Report-2.pdf" | relative_url }})!
+## Final Design Report
 
-
-
-Click the link above to see our final report for our MAE 3780 Robot Competition Project!
+Coming soon.
