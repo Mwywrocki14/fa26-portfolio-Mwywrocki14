@@ -6,7 +6,7 @@ title: Michael Wywrocki
 ## About Me
 
 
-![Profile Picture]({{ "photomichaelw.png" | relative_url }}){: class="profile-image"}
+![Profile Picture](/assets/images/photomichaelw.png){: class="profile-image"}
 
  My name is Michael Wywrocki, and I am a senior at Cornell University studying Mechanical Engineering. 
 
