@@ -26,6 +26,11 @@ We tested the fabricated rotor in a wind tunnel using a program called LabVIEW t
 
 My contributions including helping evaluate the primary design choices of our blade like the span, twist, and taper of the blade. Evaluating preliminary quality concerns like maximum torque and bending stress that our blade would experience in the wind tunnel based on the dimensions and materials. Also assisting in organizing the blade testing and data collection process. Through this process I developed skills and knowledge of aerodynamic performance, manufacturing constraints, experimental procedures, design modeling, and much more. This experience has taught me immensely about all the specific components that goes into engineering process and will apply in the real world post graduation. 
 
+**Full Report:**
+
+Here is a link to my group's full report if you would like a more in depth perspective:
+
+
 **Data and CAD Model:**
 
 Blade CAD Model: 
