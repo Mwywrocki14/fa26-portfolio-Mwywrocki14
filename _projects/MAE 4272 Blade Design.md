@@ -30,7 +30,7 @@ My contributions including helping evaluate the primary design choices of our bl
 
 Here is a link to my group's full report if you would like a more in depth perspective:
 
-[View the Final Report (PDF)]({{ '/assets/images/MAE%204272%20Design%20Project%20Final%20Report.pdf' | relative_url }})
+Click here for my final report]({{ "/assets/MAE 4272 Design Project Final Report.pdf" | relative_url }})!
 
 
 **Data and CAD Model:**
